@@ -1,0 +1,42 @@
+{
+  "players": [
+    {"id":1,"first_name":"Virat","last_name":"Kohli","position":"BAT","team":{"id":1,"full_name":"Royal Challengers Bengaluru"},"stats":{"matches":250,"runs":8014,"wickets":4,"strike_rate":132.5,"economy":0}},
+    {"id":2,"first_name":"Rohit","last_name":"Sharma","position":"BAT","team":{"id":2,"full_name":"Mumbai Indians"},"stats":{"matches":260,"runs":6523,"wickets":15,"strike_rate":130.2,"economy":8.1}},
+    {"id":3,"first_name":"Jasprit","last_name":"Bumrah","position":"BOWL","team":{"id":2,"full_name":"Mumbai Indians"},"stats":{"matches":120,"runs":500,"wickets":160,"strike_rate":0,"economy":7.2}},
+    {"id":4,"first_name":"MS","last_name":"Dhoni","position":"WK","team":{"id":3,"full_name":"Chennai Super Kings"},"stats":{"matches":500,"runs":5082,"wickets":0,"strike_rate":135.9,"economy":8.9}},
+    {"id":5,"first_name":"Suryakumar","last_name":"Yadav","position":"BAT","team":{"id":2,"full_name":"Mumbai Indians"},"stats":{"matches":120,"runs":3200,"wickets":0,"strike_rate":170.0,"economy":0}},
+    {"id":6,"first_name":"KL","last_name":"Rahul","position":"BAT","team":{"id":4,"full_name":"Lucknow Super Giants"},"stats":{"matches":150,"runs":4500,"wickets":0,"strike_rate":135.8,"economy":0}},
+    {"id":7,"first_name":"Hardik","last_name":"Pandya","position":"AR","team":{"id":5,"full_name":"Gujarat Titans"},"stats":{"matches":110,"runs":1300,"wickets":55,"strike_rate":140.5,"economy":9.5}},
+    {"id":8,"first_name":"Ravindra","last_name":"Jadeja","position":"AR","team":{"id":3,"full_name":"Chennai Super Kings"},"stats":{"matches":200,"runs":2500,"wickets":150,"strike_rate":125.0,"economy":7.8}},
+    {"id":9,"first_name":"Andre","last_name":"Russell","position":"AR","team":{"id":6,"full_name":"Kolkata Knight Riders"},"stats":{"matches":100,"runs":1800,"wickets":100,"strike_rate":165.0,"economy":9.2}},
+    {"id":10,"first_name":"Sunil","last_name":"Narine","position":"BOWL","team":{"id":6,"full_name":"Kolkata Knight Riders"},"stats":{"matches":140,"runs":1200,"wickets":170,"strike_rate":160.0,"economy":6.8}},
+    {"id":11,"first_name":"Shubman","last_name":"Gill","position":"BAT","team":{"id":5,"full_name":"Gujarat Titans"},"stats":{"matches":80,"runs":2800,"wickets":0,"strike_rate":140.2,"economy":0}},
+    {"id":12,"first_name":"Ishan","last_name":"Kishan","position":"WK","team":{"id":2,"full_name":"Mumbai Indians"},"stats":{"matches":90,"runs":2200,"wickets":0,"strike_rate":145.5,"economy":0}},
+    {"id":13,"first_name":"Yuzvendra","last_name":"Chahal","position":"BOWL","team":{"id":7,"full_name":"Rajasthan Royals"},"stats":{"matches":130,"runs":300,"wickets":200,"strike_rate":0,"economy":7.6}},
+    {"id":14,"first_name":"Rashid","last_name":"Khan","position":"BOWL","team":{"id":5,"full_name":"Gujarat Titans"},"stats":{"matches":60,"runs":200,"wickets":90,"strike_rate":0,"economy":6.5}},
+    {"id":15,"first_name":"Quinton","last_name":"de Kock","position":"WK","team":{"id":8,"full_name":"Lucknow Super Giants"},"stats":{"matches":80,"runs":2600,"wickets":0,"strike_rate":135.0,"economy":0}},
+    {"id":16,"first_name":"David","last_name":"Miller","position":"BAT","team":{"id":1,"full_name":"Royal Challengers Bengaluru"},"stats":{"matches":110,"runs":2100,"wickets":0,"strike_rate":150.0,"economy":0}},
+    {"id":17,"first_name":"Deepak","last_name":"Chahar","position":"BOWL","team":{"id":3,"full_name":"Chennai Super Kings"},"stats":{"matches":70,"runs":400,"wickets":80,"strike_rate":0,"economy":7.9}},
+    {"id":18,"first_name":"Trent","last_name":"Boult","position":"BOWL","team":{"id":7,"full_name":"Rajasthan Royals"},"stats":{"matches":90,"runs":100,"wickets":110,"strike_rate":0,"economy":8.2}},
+    {"id":19,"first_name":"Faf","last_name":"du Plessis","position":"BAT","team":{"id":1,"full_name":"Royal Challengers Bengaluru"},"stats":{"matches":100,"runs":3200,"wickets":0,"strike_rate":135.0,"economy":0}},
+    {"id":20,"first_name":"Rishabh","last_name":"Pant","position":"WK","team":{"id":9,"full_name":"Delhi Capitals"},"stats":{"matches":110,"runs":2900,"wickets":0,"strike_rate":145.8,"economy":0}},
+    {"id":21,"first_name":"Axar","last_name":"Patel","position":"AR","team":{"id":9,"full_name":"Delhi Capitals"},"stats":{"matches":130,"runs":1100,"wickets":90,"strike_rate":130.0,"economy":7.4}},
+    {"id":22,"first_name":"Moeen","last_name":"Ali","position":"AR","team":{"id":3,"full_name":"Chennai Super Kings"},"stats":{"matches":80,"runs":900,"wickets":60,"strike_rate":140.0,"economy":7.5}}
+  ],
+  "stats": {
+    "avg_runs_game": 32.0,
+    "avg_wickets_game": 1.2,
+    "total_players": 22
+  },
+  "teams": [
+    {"id":1,"full_name":"Royal Challengers Bengaluru"},
+    {"id":2,"full_name":"Mumbai Indians"},
+    {"id":3,"full_name":"Chennai Super Kings"},
+    {"id":4,"full_name":"Lucknow Super Giants"},
+    {"id":5,"full_name":"Gujarat Titans"},
+    {"id":6,"full_name":"Kolkata Knight Riders"},
+    {"id":7,"full_name":"Rajasthan Royals"},
+    {"id":8,"full_name":"Lucknow Super Giants"},
+    {"id":9,"full_name":"Delhi Capitals"}
+  ]
+}
